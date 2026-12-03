@@ -1,0 +1,1 @@
+print('GYAKIE 2 yuko tayari')
